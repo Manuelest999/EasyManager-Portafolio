@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EasyManager - Solución SaaS para gestión administrativa inteligente de pequeños comercios">
+    <meta name="keywords" content="SaaS, gestión, inventario, ventas, reportes, Punto Fijo, Falcón">
+    <meta name="author" content="EasyManager">
+    <title>EasyManager - Gestión Administrativa Inteligente</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="EasyManager - Gestión Administrativa Inteligente">
+    <meta property="og:description" content="Transformación digital para pequeños comercios en Punto Fijo, Estado Falcón">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <a href="#home" class="brand-link">
+                        <svg class="brand-logo" viewBox="0 0 40 40" aria-hidden="true">
+                            <rect x="5" y="5" width="30" height="30" rx="5" fill="currentColor"/>
+                            <path d="M12 20h16M20 12v16" stroke="white" stroke-width="2"/>
+                        </svg>
+                        <span class="brand-name">EasyManager</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="#home" class="nav-link" role="menuitem">Inicio</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#features" class="nav-link" role="menuitem">Características</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#architecture" class="nav-link" role="menuitem">Arquitectura</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#modules" class="nav-link" role="menuitem">Módulos</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#market" class="nav-link" role="menuitem">Mercado</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#investors" class="nav-link" role="menuitem">Inversores</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#plans" class="nav-link" role="menuitem">Planes</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#contact" class="nav-link nav-cta" role="menuitem">Contactar</a>
+                    </li>
+                </ul>
+                
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero" role="banner">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="hero-title-main">Digitaliza tu Negocio</span>
+                        <span class="hero-title-accent">en Punto Fijo</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        EasyManager es el sistema de gestión diseñado específicamente para pequeños comercios en Punto Fijo. 
+                        Organiza inventarios, registra ventas y genera reportes con una interfaz intuitiva y económica.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Solicitar Demo</a>
+                        <a href="#features" class="btn btn-secondary">Ver Características</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-graphic">
+                        <div class="graphic-layer layer-1"></div>
+                        <div class="graphic-layer layer-2"></div>
+                        <div class="graphic-layer layer-3"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features" aria-labelledby="features-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="features-title" class="section-title">Características Principales</h2>
+                    <p class="section-subtitle">Potencia tu negocio con herramientas inteligentes y automatizadas</p>
+                </header>
+                
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Seguridad Robusta</h3>
+                        <p class="feature-description">
+                            Autenticación JWT, cifrado SSL y protocolos OWASP para proteger tus datos.
+                        </p>
+                    </article>
+                    
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Alto Rendimiento</h3>
+                        <p class="feature-description">
+                            Arquitectura optimizada con Flask, Gunicorn y Nginx para máxima velocidad.
+                        </p>
+                    </article>
+                    
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Escalabilidad</h3>
+                        <p class="feature-description">
+                            Diseño modular que crece con tu negocio, desde MVP hasta soluciones empresariales.
+                        </p>
+                    </article>
+                    
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Inteligencia de Negocio</h3>
+                        <p class="feature-description">
+                            Reportes dinámicos con visualización de datos y exportación a PDF.
+                        </p>
+                    </article>
+                    
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Diseño Responsive</h3>
+                        <p class="feature-description">
+                            Interfaz moderna que se adapta perfectamente a cualquier dispositivo.
+                        </p>
+                    </article>
+                    
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Soporte 24/7</h3>
+                        <p class="feature-description">
+                            Asistencia técnica continua para garantizar la operatividad de tu negocio.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Architecture Section -->
+        <section id="architecture" class="architecture" aria-labelledby="architecture-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="architecture-title" class="section-title">Arquitectura Tecnológica</h2>
+                    <p class="section-subtitle">Fundamentos de ingeniería para garantizar escalabilidad y rendimiento</p>
+                </header>
+                
+                <div class="architecture-content">
+                    <div class="architecture-diagram">
+                        <div class="arch-layer frontend">
+                            <h4>Frontend</h4>
+                            <p>HTML5, CSS3, JavaScript</p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Responsive Design</span>
+                                <span class="tech-badge">Modular</span>
+                                <span class="tech-badge">UX/UI Moderna</span>
+                            </div>
+                        </div>
+                        
+                        <div class="arch-layer backend">
+                            <h4>Backend</h4>
+                            <p>Python + Flask</p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">API REST</span>
+                                <span class="tech-badge">JWT Auth</span>
+                                <span class="tech-badge">Microframework</span>
+                            </div>
+                        </div>
+                        
+                        <div class="arch-layer database">
+                            <h4>Base de Datos</h4>
+                            <p>PostgreSQL / MySQL</p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">3FN</span>
+                                <span class="tech-badge">Índices Optimizados</span>
+                                <span class="tech-badge">Alta Disponibilidad</span>
+                            </div>
+                        </div>
+                        
+                        <div class="arch-layer infrastructure">
+                            <h4>Infraestructura</h4>
+                            <p>Gunicorn + Nginx</p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">SSL/TLS</span>
+                                <span class="tech-badge">CDN</span>
+                                <span class="tech-badge">Firewall</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="architecture-details">
+                        <div class="detail-card">
+                            <h3>Modelo Cliente-Servidor</h3>
+                            <p>Separación estricta entre interfaz, lógica de negocio y persistencia de datos para máxima mantenibilidad.</p>
+                        </div>
+                        
+                        <div class="detail-card">
+                            <h3>API RESTful</h3>
+                            <p>Endpoints optimizados para comunicación eficiente entre frontend y backend con formato JSON estándar.</p>
+                        </div>
+                        
+                        <div class="detail-card">
+                            <h3>Seguridad OWASP</h3>
+                            <p>Implementación de mejores prácticas de seguridad con cifrado de extremo a extremo y auditoría continua.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modules Section -->
+        <section id="modules" class="modules" aria-labelledby="modules-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="modules-title" class="section-title">Módulos Funcionales</h2>
+                    <p class="section-subtitle">Cubre todas las áreas administrativas de tu negocio</p>
+                </header>
+                
+                <div class="modules-showcase">
+                    <div class="module-item">
+                        <div class="module-visual">
+                            <div class="module-icon inventory"></div>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Gestión de Inventario</h3>
+                            <p class="module-description">
+                                Control total de existencias con operaciones CRUD, categorización de productos 
+                                y alertas automáticas de stock bajo.
+                            </p>
+                            <ul class="module-features">
+                                <li>Control de existencias en tiempo real</li>
+                                <li>Categorización y etiquetado</li>
+                                <li>Alertas de stock</li>
+                                <li>Historial de movimientos</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="module-item">
+                        <div class="module-visual">
+                            <div class="module-icon sales"></div>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Control de Ventas</h3>
+                            <p class="module-description">
+                                Registro automatizado de transacciones con filtrado por fechas y cálculo 
+                                automático de totales diarios.
+                            </p>
+                            <ul class="module-features">
+                                <li>Registro de ventas en tiempo real</li>
+                                <li>Filtrado por períodos</li>
+                                <li>Cálculo automático de totales</li>
+                                <li>Integración con inventario</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="module-item">
+                        <div class="module-visual">
+                            <div class="module-icon reports"></div>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Inteligencia de Negocio</h3>
+                            <p class="module-description">
+                                Generación dinámica de reportes visuales con gráficos interactivos 
+                                y opción de exportación a PDF.
+                            </p>
+                            <ul class="module-features">
+                                <li>Gráficos interactivos</li>
+                                <li>Reportes personalizables</li>
+                                <li>Exportación a PDF</li>
+                                <li>Dashboard en tiempo real</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="module-item">
+                        <div class="module-visual">
+                            <div class="module-icon security"></div>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Administración de Seguridad</h3>
+                            <p class="module-description">
+                                Sistema de gestión de usuarios con roles y permisos específicos, 
+                                además de auditoría de trazas de actividad.
+                            </p>
+                            <ul class="module-features">
+                                <li>Gestión de roles y permisos</li>
+                                <li>Auditoría de actividad</li>
+                                <li>Control de accesos</li>
+                                <li>Trazabilidad completa</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Analysis Section -->
+        <section id="market" class="market" aria-labelledby="market-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="market-title" class="section-title">Análisis de Mercado</h2>
+                    <p class="section-subtitle">Oportunidad única en el ecosistema comercial de Punto Fijo</p>
+                </header>
+                
+                <div class="market-content">
+                    <div class="market-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">2,000+</div>
+                            <div class="stat-label">Microempresas en Punto Fijo</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">70%</div>
+                            <div class="stat-label">Carecen de sistemas administrativos</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">1,400</div>
+                            <div class="stat-label">Clientes potenciales</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">USD 70K</div>
+                            <div class="stat-label">Ingresos anuales potenciales</div>
+                        </div>
+                    </div>
+                    
+                    <div class="market-analysis">
+                        <div class="analysis-card">
+                            <h3>Entorno Local</h3>
+                            <p>La mayoría de los pequeños comercios en Punto Fijo gestionan sus operaciones manualmente, generando pérdida de control y baja productividad.</p>
+                            <ul class="analysis-list">
+                                <li>Incremento de emprendimientos post-pandemia</li>
+                                <li>Necesidad de control contable frente a la inflación</li>
+                                <li>Escasa oferta de software adaptado al contexto local</li>
+                                <li>Preferencia por soluciones simples y de bajo costo</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="analysis-card">
+                            <h3>Mercado Objetivo</h3>
+                            <p>Pequeños comercios, bodegas, talleres, farmacias y negocios minoristas con menos de 10 empleados.</p>
+                            <ul class="analysis-list">
+                                <li><strong>Demográfica:</strong> Comerciantes de 25 a 55 años</li>
+                                <li><strong>Geográfica:</strong> Punto Fijo, Carirubana, Los Taques</li>
+                                <li><strong>Psicográfica:</strong> Emprendedores que buscan modernizar</li>
+                                <li><strong>Conductual:</strong> Requieren control de inventario y ventas</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="analysis-card">
+                            <h3>Ventajas Competitivas</h3>
+                            <p>EasyManager se destaca frente a la competencia por su adaptación al mercado local.</p>
+                            <ul class="analysis-list">
+                                <li>Interfaz sencilla y funcional</li>
+                                <li>Personalización por tipo de negocio</li>
+                                <li>Uso offline y soporte local</li>
+                                <li>Precio accesible y actualizaciones periódicas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investors Section -->
+        <section id="investors" class="investors" aria-labelledby="investors-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="investors-title" class="section-title">Oportunidad de Inversión</h2>
+                    <p class="section-subtitle">Únase a la transformación digital del comercio local en Punto Fijo</p>
+                </header>
+                
+                <div class="investors-content">
+                    <div class="investment-highlights">
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.41 16.09V20h-2.67v-1.93c-1.71-.36-3.16-1.46-3.27-3.4h1.96c.1.81.45 1.61 1.67 1.61 1.16 0 1.6-.64 1.6-1.46 0-.84-.68-1.22-1.88-1.64-1.78-.62-3.34-1.44-3.34-3.5 0-1.68 1.13-2.91 2.93-3.21V5h2.67v1.95c1.86.45 2.79 1.86 2.85 3.39H14.3c-.05-1.11-.64-1.63-1.63-1.63-1.01 0-1.46.54-1.46 1.34 0 .74.49 1.12 1.66 1.54 1.83.65 3.55 1.35 3.55 3.64 0 1.87-1.18 3.05-3.01 3.36z"/>
+                                </svg>
+                            </div>
+                            <h3>Inversión Inicial</h3>
+                            <div class="highlight-value">USD 8,000</div>
+                            <p>Capital mínimo para desarrollo y lanzamiento inicial</p>
+                        </div>
+                        
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/>
+                                </svg>
+                            </div>
+                            <h3>ROI Proyectado</h3>
+                            <div class="highlight-value">212%</div>
+                            <p>Retorno sobre inversión en 5 años</p>
+                        </div>
+                        
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                                </svg>
+                            </div>
+                            <h3>Punto de Equilibrio</h3>
+                            <div class="highlight-value">Año 2</div>
+                            <p>Recuperación total de la inversión</p>
+                        </div>
+                        
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <h3>Tasa de Crecimiento</h3>
+                            <div class="highlight-value">40%</div>
+                            <p>Crecimiento anual compuesto proyectado</p>
+                        </div>
+                    </div>
+                    
+                    <div class="investment-details">
+                        <div class="detail-section">
+                            <h3>Propuesta de Valor para Inversores</h3>
+                            <div class="value-grid">
+                                <div class="value-item">
+                                    <h4>Mercado Subatendido</h4>
+                                    <p>1,400 clientes potenciales sin soluciones adecuadas en Punto Fijo y zona norte</p>
+                                </div>
+                                <div class="value-item">
+                                    <h4>Modelo SaaS Recurrente</h4>
+                                    <p>Ingresos predecibles con tasa de retención estimada del 85% anual</p>
+                                </div>
+                                <div class="value-item">
+                                    <h4>Baja Barrera de Entrada</h4>
+                                    <p>Competencia limitada y adaptación específica al contexto venezolano</p>
+                                </div>
+                                <div class="value-item">
+                                    <h4>Escalabilidad Regional</h4>
+                                    <p>Modelo replicable en otras ciudades de Venezuela con potencial nacional</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h3>Proyecciones Financieras Detalladas</h3>
+                            <div class="financial-table">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Métrica</th>
+                                            <th>Año 1</th>
+                                            <th>Año 2</th>
+                                            <th>Año 3</th>
+                                            <th>Año 4</th>
+                                            <th>Año 5</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Usuarios</td>
+                                            <td>100</td>
+                                            <td>225</td>
+                                            <td>350</td>
+                                            <td>525</td>
+                                            <td>700</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Ingresos</td>
+                                            <td>USD 2,400</td>
+                                            <td>USD 5,400</td>
+                                            <td>USD 8,400</td>
+                                            <td>USD 12,600</td>
+                                            <td>USD 17,000</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Costos Operativos</td>
+                                            <td>USD 3,500</td>
+                                            <td>USD 4,200</td>
+                                            <td>USD 5,000</td>
+                                            <td>USD 6,000</td>
+                                            <td>USD 7,000</td>
+                                        </tr>
+                                        <tr>
+                                            <td>EBITDA</td>
+                                            <td>USD -1,100</td>
+                                            <td>USD 1,200</td>
+                                            <td>USD 3,400</td>
+                                            <td>USD 6,600</td>
+                                            <td>USD 10,000</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Margen Neto</td>
+                                            <td>-45.8%</td>
+                                            <td>22.2%</td>
+                                            <td>40.5%</td>
+                                            <td>52.4%</td>
+                                            <td>58.8%</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h3>Análisis de Riesgos y Mitigación</h3>
+                            <div class="risk-grid">
+                                <div class="risk-item">
+                                    <h4>Riesgo Económico</h4>
+                                    <p class="risk-description">Inestabilidad económica y fluctuaciones cambiarias</p>
+                                    <p class="risk-mitigation"><strong>Mitigación:</strong> Precios en USD, modelo recurrente, valor agregado local</p>
+                                </div>
+                                <div class="risk-item">
+                                    <h4>Riesgo Tecnológico</h4>
+                                    <p class="risk-description">Adopción lenta de tecnología por comerciantes</p>
+                                    <p class="risk-mitigation"><strong>Mitigación:</strong> Interfaz intuitiva, capacitación personalizada, soporte local</p>
+                                </div>
+                                <div class="risk-item">
+                                    <h4>Riesgo de Mercado</h4>
+                                    <p class="risk-description">Competencia de soluciones internacionales</p>
+                                    <p class="risk-mitigation"><strong>Mitigación:</strong> Adaptación fiscal local, precios competitivos, soporte presencial</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h3>Estructura de Inversión Sugerida</h3>
+                            <div class="investment-structure">
+                                <div class="structure-item">
+                                    <div class="structure-percentage">40%</div>
+                                    <div class="structure-details">
+                                        <h4>Desarrollo Tecnológico</h4>
+                                        <p>USD 3,200 - Plataforma, infraestructura, seguridad</p>
+                                    </div>
+                                </div>
+                                <div class="structure-item">
+                                    <div class="structure-percentage">25%</div>
+                                    <div class="structure-details">
+                                        <h4>Marketing y Ventas</h4>
+                                        <p>USD 2,000 - Promoción, equipo comercial, demostraciones</p>
+                                    </div>
+                                </div>
+                                <div class="structure-item">
+                                    <div class="structure-percentage">20%</div>
+                                    <div class="structure-details">
+                                        <h4>Operaciones</h4>
+                                        <p>USD 1,600 - Soporte, capacitación, administración</p>
+                                    </div>
+                                </div>
+                                <div class="structure-item">
+                                    <div class="structure-percentage">15%</div>
+                                    <div class="structure-details">
+                                        <h4>Capital de Trabajo</h4>
+                                        <p>USD 1,200 - Reserva para primeros 6 meses de operación</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="investor-cta">
+                            <h3>¿Interesado en Invertir?</h3>
+                            <p>Contáctenos para recibir el memorandum de inversión completo y análisis detallado del proyecto.</p>
+                            <div class="cta-actions">
+                                <a href="#contact" class="btn btn-primary">Solicitar Información de Inversión</a>
+                                <button class="btn btn-outline" onclick="window.print()">Imprimir Resumen Ejecutivo</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plans Section -->
+        <section id="plans" class="plans" aria-labelledby="plans-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="plans-title" class="section-title">Planes de Precios</h2>
+                    <p class="section-subtitle">Modelo de licencia anual con soporte técnico incluido</p>
+                </header>
+                
+                <div class="plans-grid">
+                    <article class="plan-card">
+                        <div class="plan-header">
+                            <h3 class="plan-title">Básico</h3>
+                            <div class="plan-price">
+                                <span class="price-amount">$4</span>
+                                <span class="price-period">USD / mes</span>
+                            </div>
+                            <p class="plan-description">Ideal para pequeños negocios que inician su digitalización</p>
+                        </div>
+                        
+                        <ul class="plan-features">
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Registro completo de ventas
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Control de inventario básico
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Reportes simples
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Soporte por email
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Actualizaciones automáticas
+                            </li>
+                        </ul>
+                        
+                        <button class="btn btn-outline plan-cta">Seleccionar Básico</button>
+                    </article>
+                    
+                    <article class="plan-card featured">
+                        <div class="plan-badge">Más Popular</div>
+                        <div class="plan-header">
+                            <h3 class="plan-title">Premium</h3>
+                            <div class="plan-price">
+                                <span class="price-amount">$7</span>
+                                <span class="price-period">USD / mes</span>
+                            </div>
+                            <p class="plan-description">Para negocios que requieren control avanzado y análisis</p>
+                        </div>
+                        
+                        <ul class="plan-features">
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Todo lo del plan Básico
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Reportes gráficos avanzados
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Soporte técnico prioritario
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Control de gastos integrado
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Exportación a PDF/Excel
+                            </li>
+                            <li class="feature-included">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                Capacitación personalizada
+                            </li>
+                        </ul>
+                        
+                        <button class="btn btn-primary plan-cta">Seleccionar Premium</button>
+                    </article>
+                </div>
+                
+                <div class="projections-section">
+                    <h3 class="projections-title">Proyecciones de Crecimiento</h3>
+                    <div class="projections-grid">
+                        <div class="projection-card">
+                            <h4>Adopción de Usuarios</h4>
+                            <div class="projection-data">
+                                <div class="data-point">
+                                    <span class="year">Año 1</span>
+                                    <span class="value">100 usuarios</span>
+                                </div>
+                                <div class="data-point">
+                                    <span class="year">Año 3</span>
+                                    <span class="value">350 usuarios</span>
+                                </div>
+                                <div class="data-point">
+                                    <span class="year">Año 5</span>
+                                    <span class="value">700 usuarios</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="projection-card">
+                            <h4>Ingresos Proyectados</h4>
+                            <div class="projection-data">
+                                <div class="data-point">
+                                    <span class="year">Año 1</span>
+                                    <span class="value">USD 2,400</span>
+                                </div>
+                                <div class="data-point">
+                                    <span class="year">Año 3</span>
+                                    <span class="value">USD 8,400</span>
+                                </div>
+                                <div class="data-point">
+                                    <span class="year">Año 5</span>
+                                    <span class="value">USD 17,000</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="projection-card">
+                            <h4>Viability Metrics</h4>
+                            <div class="projection-data">
+                                <div class="data-point">
+                                    <span class="year">Inversión Inicial</span>
+                                    <span class="value">USD 8,000</span>
+                                </div>
+                                <div class="data-point">
+                                    <span class="year">Costos Anuales</span>
+                                    <span class="value">USD 3,500</span>
+                                </div>
+                                <div class="data-point">
+                                    <span class="year">Punto Equilibrio</span>
+                                    <span class="value">Año 2</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="contact-title" class="section-title">Contacto</h2>
+                    <p class="section-subtitle">Comienza tu transformación digital hoy mismo</p>
+                </header>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Ubicación</h3>
+                                <p>Punto Fijo, Estado Falcón<br>Venezuela</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>info@easymanager.com<br>soporte@easymanager.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Teléfono</h3>
+                                <p>+58 269-XXX-XXXX<br>Lunes a Viernes 9:00-18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Empresa</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="plan">Plan de Interés</label>
+                            <select id="plan" name="plan">
+                                <option value="">Seleccionar...</option>
+                                <option value="basico">Básico - $4/mes</option>
+                                <option value="premium">Premium - $7/mes</option>
+                                <option value="investor">Información de Inversión</option>
+                                <option value="custom">Consultoría personalizada</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand-footer">
+                        <svg class="brand-logo" viewBox="0 0 40 40" aria-hidden="true">
+                            <rect x="5" y="5" width="30" height="30" rx="5" fill="currentColor"/>
+                            <path d="M12 20h16M20 12v16" stroke="white" stroke-width="2"/>
+                        </svg>
+                        <span class="brand-name">EasyManager</span>
+                    </div>
+                    <p class="footer-description">
+                        Gestión Administrativa Inteligente para la transformación digital de pequeños comercios.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Producto</h4>
+                        <ul>
+                            <li><a href="#features">Características</a></li>
+                            <li><a href="#modules">Módulos</a></li>
+                            <li><a href="#plans">Planes</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Tecnología</h4>
+                        <ul>
+                            <li><a href="#architecture">Arquitectura</a></li>
+                            <li><a href="#security">Seguridad</a></li>
+                            <li><a href="#api">API</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Soporte</h4>
+                        <ul>
+                            <li><a href="#contact">Contacto</a></li>
+                            <li><a href="#docs">Documentación</a></li>
+                            <li><a href="#help">Ayuda</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 EasyManager. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Política de Privacidad</a>
+                    <a href="#terms">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
